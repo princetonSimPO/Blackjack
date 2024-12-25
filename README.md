@@ -1,4 +1,4 @@
-# Generative AI With Large Language Models
+# DoNotTranslateRedPost
 
 This repository contains detailed code examples for the course [Generative AI With Large Language Models](https://www.coursera.org/learn/generative-ai-with-llms), offered by [DeepLearning.AI](https://www.deeplearning.ai/) on [Coursera](https://www.coursera.org/).
 
